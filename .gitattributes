@@ -1,0 +1,2 @@
+data/globalterrorismdb_0718dist_v.csv filter=lfs diff=lfs merge=lfs -text
+notebook/cleaned_df.pkl filter=lfs diff=lfs merge=lfs -text
